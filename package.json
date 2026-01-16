@@ -1,0 +1,38 @@
+{
+  "name": "@magicwrx/selector",
+  "version": "0.0.5",
+  "description": "MXN Selector (Vibe Selector) button tool",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch",
+    "clean": "rm -rf dist"
+  },
+  "keywords": [
+    "mxn",
+    "selector",
+    "vibe",
+    "indicator",
+    "ui"
+  ],
+  "author": "MagicWRX Studio",
+  "license": "MIT",
+  "peerDependencies": {
+    "react": "^18.0.0 || ^19.0.0",
+    "react-dom": "^18.0.0 || ^19.0.0"
+  },
+  "devDependencies": {
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "typescript": "^5.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/MagicWRX/shared.git",
+    "directory": "selector"
+  },
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com"
+  }
+}
